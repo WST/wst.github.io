@@ -18,3 +18,4 @@ This is the personal knowledge base of `Ilya Averkov <https://averkov.net/>`_, w
    server/index
    hardware/index
    diy/index
+   thoughts/index
