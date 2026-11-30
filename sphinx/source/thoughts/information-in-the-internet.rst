@@ -43,7 +43,7 @@ Rot, which is worse than disappearance
 
 A dead link at least announces itself. The drearier failure is information that keeps circulating while every hop makes it worse, unnoticed, because the damaged copy is the one people share.
 
-Keeping an original stopped being normal. What travels is whatever a platform put on a screen. Someone screenshots a photograph, crops the edges without meaning to, and posts that as the picture; the next person screenshots the post. Video becomes a recording of an already compressed picture. Chat apps do it unasked, resizing a photo because it was “too large for a conversation”. Nothing later in the chain can put the detail back.
+Keeping an original stopped being normal. What travels is whatever a platform put on a screen. Someone screenshots a photograph, crops the edges without meaning to, and posts that as the picture; the next person screenshots the post. Video becomes a recording of an already compressed picture — often with the overlay buttons (“Like”, “Comment”) captured. Chat apps do it unasked, resizing a photo because it was “too large for a conversation”. Nothing later in the chain can put the detail back.
 
 The excuse is ready-made: cameras were bad, and this is what quality was like. I have seen that said of shots from perfectly good cameras, ruined by a long chain of JPEG. The damage happened in the pipeline. People forgive the pipeline because of the opposite myth — that digital means a perfect copy, so a digitized thing cannot wear out. A perfect copy is a bit-for-bit duplicate of one file. A 4K re-encode of a crushed source is just a larger file of the same damage.
 
