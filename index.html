@@ -495,11 +495,7 @@
       const prefersReduce = REDUCED; // reuse
 
       let W, H, COLS, ROWS, CELL;
-      // 96 is the column count this page produced in a maximized Chrome window on a
-      // 3840×2160 display (device scale 1.6, page zoom 125%): viewport 1920×955 CSS px.
-      // In portrait the same count is applied to the height, so cells stay a similar
-      // size instead of shrinking to the narrow side.
-      const FIXED_CELLS = 96;
+      const FIXED_CELLS = 80;
       function resize(){
         W = canvas.width = innerWidth;
         H = canvas.height = innerHeight;
