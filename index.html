@@ -495,15 +495,16 @@
       const prefersReduce = REDUCED; // reuse
 
       let W, H, COLS, ROWS, CELL;
+      // Column count is fixed so the games take the same number of steps on every
+      // screen. 96 is the grid this page produced in a maximized Chrome window on a
+      // 3840×2160 display (device scale 1.6, page zoom 125%): viewport 1920×955 CSS px.
+      const FIXED_COLS = 96;
       function resize(){
         W = canvas.width = innerWidth;
         H = canvas.height = innerHeight;
-        // choose a cell size that yields ~80-120 columns, accounting for device pixel ratio
-        const dpr = window.devicePixelRatio || 1;
-        const baseCellSize = Math.max(6, Math.floor(Math.min(W, H) / 90));
-        CELL = Math.max(baseCellSize, Math.floor(baseCellSize * Math.min(dpr, 2))); // cap at 2x to avoid too large cells
-        COLS = Math.floor(W / CELL);
-        ROWS = Math.floor(H / CELL);
+        COLS = FIXED_COLS;
+        CELL = W / COLS;
+        ROWS = Math.max(1, Math.floor(H / CELL));
       }
       addEventListener('resize', resize, {passive:true});
       resize();
