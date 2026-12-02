@@ -495,16 +495,23 @@
       const prefersReduce = REDUCED; // reuse
 
       let W, H, COLS, ROWS, CELL;
-      // Column count is fixed so the games take the same number of steps on every
-      // screen. 96 is the grid this page produced in a maximized Chrome window on a
+      // 96 is the column count this page produced in a maximized Chrome window on a
       // 3840×2160 display (device scale 1.6, page zoom 125%): viewport 1920×955 CSS px.
-      const FIXED_COLS = 96;
+      // In portrait the same count is applied to the height, so cells stay a similar
+      // size instead of shrinking to the narrow side.
+      const FIXED_CELLS = 96;
       function resize(){
         W = canvas.width = innerWidth;
         H = canvas.height = innerHeight;
-        COLS = FIXED_COLS;
-        CELL = W / COLS;
-        ROWS = Math.max(1, Math.floor(H / CELL));
+        if (H > W) {
+          ROWS = FIXED_CELLS;
+          CELL = H / ROWS;
+          COLS = Math.max(1, Math.floor(W / CELL));
+        } else {
+          COLS = FIXED_CELLS;
+          CELL = W / COLS;
+          ROWS = Math.max(1, Math.floor(H / CELL));
+        }
       }
       addEventListener('resize', resize, {passive:true});
       resize();
