@@ -3,7 +3,7 @@ Using Electrolab 1s BOOSTER v3.2
 
 When you’re building electronic gadgets, power is one of those questions that shows up sooner or later. While the board is still in development, it’s usually hooked up to a lab supply or some other stationary source. But the moment you want the thing to become a self-contained portable device, a whole pile of questions appears: which cell to pick? A primary cell, or a rechargeable? If it’s rechargeable, how do you charge it? How do you get the voltage the circuit actually wants, when the circuit wants 12 V and the cell gives you about 4? Stack three of them? And if the circuit shorts, does the battery catch fire?
 
-The Electrolab 1s BOOSTER already answers these, and quite a few others, and I use it a lot in my own projects. It has a holder for a single 18650 cell, overcurrent protection, a charge controller, a step-up converter with 5, 12 and 24 V outputs, and contacts for a power switch.
+The Electrolab 1s BOOSTER already answers these, and quite a few others, and I use it a lot in my own projects. It has a holder for a single 18650 cell, overcurrent protection, a charge controller, a step-up converter with 5, 12 and 24 V output modes, and contacts for a power switch.
 
 .. raw:: html
 
