@@ -11,3 +11,4 @@ This section contains information about my DIY projects and experiments.
 
    uverasing
    exegate-sinetower-sn2000-usage
+   electrolab-booster-1s-usage
