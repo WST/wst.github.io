@@ -5,6 +5,12 @@ When you’re building electronic gadgets, power is one of those questions that 
 
 The Electrolab 1s BOOSTER already answers these, and quite a few others, and I use it a lot in my own projects. It has a holder for a single 18650 cell, overcurrent protection, a charge controller, a step-up converter with 5, 12 and 24 V outputs, and contacts for a power switch.
 
+.. raw:: html
+
+   <div class="swiper-slider-container" style="width: 100%; height: auto; margin: 20px 0;">
+      <img src="/docs/_static/images/softstart/module.png" alt="The module" />
+   </div>
+
 Unfortunately, the module is not without its flaws. It regularly let me down whenever I needed to power a load with a large inrush current at startup — the load simply tripped the protection, even though the device’s average current draw sat perfectly well inside what the module is rated for.
 
 At some point I got tired enough of this that I decided to build a special “crutch”: a soft-start adapter, so the load comes up gradually, whether that’s a motor that needs to spin up or an audio amplifier with large bulk capacitors on its supply rails. The circuit is about as simple as it gets:
