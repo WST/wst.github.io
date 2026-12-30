@@ -1,0 +1,28 @@
+High Voltage Booster (RV-HWB)
+=============================
+
+The Retro Vanadzor High Voltage Booster module (RV-HWB) is a small board that can be used to obtain 380 V DC from a 9 V or 12 V DC source. Its primary purpose is to power the popular J321βγ Geiger tubes in homemade dosimeters.
+
+The output voltage can be adjusted so the module can be used with tubes such as СТС-5, СТС-6, СБМ-20, СБМ-21, СБМ-20-1 and others, as well as for Nixie or VFD clocks. To adjust the output voltage, change the resistance of the resistor labelled "R*" on the board as follows:
+
++-------------+------------------------+----------------------+
+| Total value | Parts                  | Output voltage       |
++=============+========================+======================+
+| 3.9M        | 3 × 1.3M               | 450V (for dekatrons) |
++-------------+------------------------+----------------------+
+| 3.5M        | 2 × 1.2M + 1.1M        | 400V (for СБМ)       |
++-------------+------------------------+----------------------+
+| 3.3M        | 3 × 1.1M               | 380V (default)       |
++-------------+------------------------+----------------------+
+| 2.63M       | 1.2M + 750k + 680k     | 300V (for flash)     |
++-------------+------------------------+----------------------+
+| 2.18M       | 2 × 750k + 680k        | 250V (for valves)    |
++-------------+------------------------+----------------------+
+| 1.56M       | 620k + 2 × 470k        | 180V (for Nixie)     |
++-------------+------------------------+----------------------+
+| 1.47M       | 1.1M + 220k + 150k     | 170V (for Nixie)     |
++-------------+------------------------+----------------------+
+| 215k        | 100k + 68k + 47k       | 27V (for VFD)        |
++-------------+------------------------+----------------------+
+
+The module's idle current draw is about 20 mA at 9 V.
