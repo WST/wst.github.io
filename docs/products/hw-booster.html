@@ -132,7 +132,11 @@ document.addEventListener('DOMContentLoaded', function() {
 <li class="toctree-l1"><a class="reference internal" href="../hardware/index.html">Computer Hardware</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../diy/index.html">DIY Projects</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="index.html">DIY Products</a><ul class="current">
-<li class="toctree-l2 current"><a class="current reference internal" href="#">High Voltage Booster (RV-HWB)</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">High Voltage Booster (RV-HWB)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#specifications">Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#customizations">Customizations</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../thoughts/index.html">Thoughts</a></li>
@@ -165,6 +169,29 @@ document.addEventListener('DOMContentLoaded', function() {
   <section id="high-voltage-booster-rv-hwb">
 <h1>High Voltage Booster (RV-HWB)<a class="headerlink" href="#high-voltage-booster-rv-hwb" title="Link to this heading"></a></h1>
 <p>The Retro Vanadzor High Voltage Booster module (RV-HWB) is a small board that can be used to obtain 380 V DC from a 9 V or 12 V DC source. Its primary purpose is to power the popular J321βγ Geiger tubes in homemade dosimeters.</p>
+<section id="specifications">
+<h2>Specifications<a class="headerlink" href="#specifications" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Input voltage</p></td>
+<td><p>9V DC – 12V DC</p></td>
+</tr>
+<tr class="row-odd"><td><p>Output voltage</p></td>
+<td><p>380V DC ±5%</p></td>
+</tr>
+<tr class="row-even"><td><p>Dimensions</p></td>
+<td><p>40 mm × 25 mm</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="customizations">
+<h2>Customizations<a class="headerlink" href="#customizations" title="Link to this heading"></a></h2>
 <p>The output voltage can be adjusted so the module can be used with tubes such as СТС-5, СТС-6, СБМ-20, СБМ-21, СБМ-20-1 and others, as well as for Nixie or VFD clocks. To adjust the output voltage, change the resistance of the resistor labelled “R*” on the board as follows:</p>
 <table class="docutils align-default">
 <thead>
@@ -209,6 +236,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </tbody>
 </table>
 <p>The module’s idle current draw is about 31 mA at 9 V. This can be reduced to about 21 mA by replacing the 150 µH inductor with a 1 mH one, at the cost of much lower output power, which should still be enough for Geiger counters.</p>
+</section>
 </section>
 
 
