@@ -5,4 +5,4 @@ DIY Products
    :maxdepth: 1
    :caption: DIY Products:
 
-   hw-booster
+   hv-booster
