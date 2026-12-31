@@ -20,3 +20,4 @@ This is the personal knowledge base of `Ilya Averkov <https://wst.github.io/>`_,
    diy/index
    products/index
    thoughts/index
+ 
