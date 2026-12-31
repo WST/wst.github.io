@@ -3,6 +3,10 @@ High Voltage Booster (RV-HWB)
 
 The Retro Vanadzor High Voltage Booster module (RV-HWB) is a small board that can be used to obtain 380 V DC from a 9 V or 12 V DC source. Its primary purpose is to power the popular J321βγ Geiger tubes in homemade dosimeters.
 
+.. danger::
+
+   This module produces voltages that can be lethal. Use it only if you know what you are doing and understand the risks of working with high voltage. The author accepts no responsibility for injury, death, or damage resulting from the use of this module.
+
 Specifications
 --------------
 
