@@ -25,4 +25,4 @@ The output voltage can be adjusted so the module can be used with tubes such as 
 | 215k        | 100k + 68k + 47k       | 27V (for VFD)        |
 +-------------+------------------------+----------------------+
 
-The module's idle current draw is about 31 mA at 9 V. This can be reduced to about 21 mA by replacing the 150 µH inductor with a 1 mH one, at the cost of much lower output power, which should still be enough for Geiger counters.
+The module’s idle current draw is about 31 mA at 9 V. This can be reduced to about 21 mA by replacing the 150 µH inductor with a 1 mH one, at the cost of much lower output power, which should still be enough for Geiger counters.
