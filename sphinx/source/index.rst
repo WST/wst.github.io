@@ -7,6 +7,8 @@ Knowledge Base
 
 This is the personal knowledge base of `Ilya Averkov <https://wst.github.io/>`_, where I document and share insights on programming, network administration, computer hardware, and electronics in a broad sense.
 
+I always try to be as “soy” as humanly possible, and seeing how some people get butthurt over the use of Anglicisms in Russian, I decided to take things a step further and make my website entirely in English.
+
 .. toctree::
    :maxdepth: 2
    :caption: Contents:
